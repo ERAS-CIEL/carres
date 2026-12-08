@@ -62,15 +62,48 @@ int main()
     cout << endl << "=========================================" << endl;
     cout << "--- Test des constructeurs ---" << endl;
 
-    // Appel automatique du constructeur par défaut (initialise à 0, 0, 0)
     CCarre c2;
     cout << endl << "Carre c2 (constructeur par defaut) :" << endl;
     c2.Afficher();
 
-    // Appel automatique du constructeur paramétré (initialise à 100, 200, 75)
     CCarre c3(100, 200, 75);
     cout << endl << "Carre c3 (constructeur parametre) :" << endl;
     c3.Afficher();
+
+    // =========================================================
+    // Etape 8 : Allocation dynamique sur le tas avec new / delete (Commit #9)
+    // =========================================================
+    cout << endl << "=========================================" << endl;
+    cout << "--- Test en allocation dynamique (tas) ---" << endl;
+
+    // 1. Test avec le constructeur par défaut sur le tas
+    CCarre* pCarre1 = new CCarre();
+    cout << endl << "Carre dynamique 1 (constructeur par defaut) :" << endl;
+    pCarre1->Afficher();
+
+    // Utilisation des setters et de Deplacer via l'opérateur ->
+    pCarre1->Setsx(15);
+    pCarre1->Setsy(30);
+    pCarre1->Setcote(40);
+    pCarre1->Deplacer('s', 10); // sy passe de 30 à 40
+    cout << "Apres modification et deplacement Sud de 10 :" << endl;
+    pCarre1->Afficher();
+
+    // Libération de la mémoire
+    delete pCarre1;
+
+    // 2. Test avec le constructeur paramétré sur le tas
+    CCarre* pCarre2 = new CCarre(50, 60, 120);
+    cout << endl << "Carre dynamique 2 (constructeur parametre) :" << endl;
+    pCarre2->Afficher();
+
+    pCarre2->Deplacer(20, -10); // Position passe à (70, 50)
+    cout << "Apres deplacement vecteur (20, -10) :" << endl;
+    pCarre2->Afficher();
+    cout << "Verification cote avec GetCote() : " << pCarre2->GetCote() << " pixels" << endl;
+
+    // Libération de la mémoire
+    delete pCarre2;
 
     return 0;
 }

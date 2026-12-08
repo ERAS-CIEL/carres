@@ -32,11 +32,31 @@ int main()
     c1.Afficher();
 
     // Test de la surcharge Deplacer(dx, dy) (Commit #6)
-    // Position actuelle avant appel : (25, 20)
-    // Avec dx = -10 et dy = 30, la nouvelle position doit être (15, 50)
     c1.Deplacer(-10, 30);
     cout << endl << "--- Apres deplacement par vecteur (-10, 30) ---" << endl;
     c1.Afficher();
+
+    // =========================================================
+    // Etape 6 : Tableau de 4 carres (Commit #7)
+    // =========================================================
+    CCarre tabCarres[4];
+
+    // Initialisation des 4 carrés avec des valeurs différentes grâce à une boucle
+    for (int i = 0; i < 4; i++)
+    {
+        tabCarres[i].Setsx((i + 1) * 10);   // 10, 20, 30, 40
+        tabCarres[i].Setsy((i + 1) * 20);   // 20, 40, 60, 80
+        tabCarres[i].Setcote((i + 1) * 15); // 15, 30, 45, 60
+    }
+
+    // Affichage des 4 carrés
+    cout << endl << "=========================================" << endl;
+    cout << "--- Affichage du tableau de 4 carres ---" << endl;
+    for (int i = 0; i < 4; i++)
+    {
+        cout << endl << "Carre numero " << i + 1 << " :" << endl;
+        tabCarres[i].Afficher();
+    }
 
     return 0;
 }

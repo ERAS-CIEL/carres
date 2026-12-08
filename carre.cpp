@@ -1,6 +1,5 @@
 #include <iostream>
 #include "carre.h"
-
 using namespace std;
 
 void CCarre::Setsx(int sx1)
@@ -38,4 +37,26 @@ int CCarre::Getsy()
 int CCarre::GetCote()
 {
     return cote;
+}
+
+void CCarre::Deplacer(char direction, int saut)
+{
+    switch (direction)
+    {
+    case 'n':
+        sy = sy - saut;
+        break;
+
+    case 's':
+        sy = sy + saut;
+        break;
+
+    case 'o':
+        sx = sx - saut;
+        break;
+
+    case 'e':
+        sx = sx + saut;
+        break;
+    }
 }

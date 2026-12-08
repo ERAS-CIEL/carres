@@ -8,6 +8,21 @@ private:
     int cote;
 
 public:
+    // Fonction : Constructeur par défaut, initialise les attributs à 0
+    // Paramètre en entrée : aucun
+    // Paramètre en sortie : aucun
+    // Valeur de retour : aucune
+    CCarre();
+
+    // Fonction : Constructeur paramétré, initialise les attributs avec les valeurs passées
+    // Paramètres en entrée :
+    //   - sx1 : coordonnée X initiale en pixels (entier)
+    //   - sy1 : coordonnée Y initiale en pixels (entier)
+    //   - cote1 : longueur initiale du côté en pixels (entier)
+    // Paramètre en sortie : aucun
+    // Valeur de retour : aucune
+    CCarre(int sx1, int sy1, int cote1);
+
     // Fonction : Affecte une nouvelle valeur à la coordonnée X du sommet supérieur gauche
     // Paramètre en entrée : sx1 (entier, coordonnée X en pixels)
     // Paramètre en sortie : aucun

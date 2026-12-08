@@ -41,15 +41,13 @@ int main()
     // =========================================================
     CCarre tabCarres[4];
 
-    // Initialisation des 4 carrés avec des valeurs différentes grâce à une boucle
     for (int i = 0; i < 4; i++)
     {
-        tabCarres[i].Setsx((i + 1) * 10);   // 10, 20, 30, 40
-        tabCarres[i].Setsy((i + 1) * 20);   // 20, 40, 60, 80
-        tabCarres[i].Setcote((i + 1) * 15); // 15, 30, 45, 60
+        tabCarres[i].Setsx((i + 1) * 10);
+        tabCarres[i].Setsy((i + 1) * 20);
+        tabCarres[i].Setcote((i + 1) * 15);
     }
 
-    // Affichage des 4 carrés
     cout << endl << "=========================================" << endl;
     cout << "--- Affichage du tableau de 4 carres ---" << endl;
     for (int i = 0; i < 4; i++)
@@ -57,6 +55,22 @@ int main()
         cout << endl << "Carre numero " << i + 1 << " :" << endl;
         tabCarres[i].Afficher();
     }
+
+    // =========================================================
+    // Etape 7 : Test des constructeurs (Commit #8)
+    // =========================================================
+    cout << endl << "=========================================" << endl;
+    cout << "--- Test des constructeurs ---" << endl;
+
+    // Appel automatique du constructeur par défaut (initialise à 0, 0, 0)
+    CCarre c2;
+    cout << endl << "Carre c2 (constructeur par defaut) :" << endl;
+    c2.Afficher();
+
+    // Appel automatique du constructeur paramétré (initialise à 100, 200, 75)
+    CCarre c3(100, 200, 75);
+    cout << endl << "Carre c3 (constructeur parametre) :" << endl;
+    c3.Afficher();
 
     return 0;
 }

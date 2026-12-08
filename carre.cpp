@@ -1,5 +1,6 @@
 #include <iostream>
 #include "carre.h"
+
 using namespace std;
 
 void CCarre::Setsx(int sx1)
@@ -59,4 +60,10 @@ void CCarre::Deplacer(char direction, int saut)
         sx = sx + saut;
         break;
     }
+}
+
+void CCarre::Deplacer(int dx, int dy)
+{
+    sx = sx + dx;
+    sy = sy + dy;
 }

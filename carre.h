@@ -58,4 +58,12 @@ public:
     //   - saut : nombre de pixels de déplacement du carré
     // Sortie : Aucune
     void Deplacer(char direction, int saut);
+
+    // Fonction : Déplace le carré selon un vecteur de déplacement (dx, dy)
+    // Paramètres en entrée :
+    //   - dx : déplacement horizontal en pixels (entier)
+    //   - dy : déplacement vertical en pixels (entier)
+    // Paramètre en sortie : aucun
+    // Valeur de retour : aucune (void)
+    void Deplacer(int dx, int dy);
 };

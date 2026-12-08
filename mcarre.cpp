@@ -4,16 +4,21 @@ using namespace std;
 
 int main()
 {
-    // Déclaration (instanciation) d'un objet c1 de type CCarre
     CCarre c1;
 
-    // Affectation des valeurs via les méthodes Set...
+    // Affectation des valeurs
     c1.Setsx(10);
     c1.Setsy(25);
     c1.Setcote(50);
 
-    // Affichage des caractéristiques du carré
+    // Affichage via la méthode Afficher()
     c1.Afficher();
+
+    // Test et affichage des valeurs retournées par les méthodes Get()
+    cout << endl << "Verification avec les methodes Get :" << endl;
+    cout << "  Valeur de sx   : " << c1.Getsx() << endl;
+    cout << "  Valeur de sy   : " << c1.Getsy() << endl;
+    cout << "  Valeur de cote : " << c1.GetCote() << endl;
 
     return 0;
 }

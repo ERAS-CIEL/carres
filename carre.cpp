@@ -24,3 +24,18 @@ void CCarre::Afficher()
     cout << "  Sommet superieur gauche : (" << sx << ", " << sy << ")" << endl;
     cout << "  Cote : " << cote << " pixels" << endl;
 }
+
+int CCarre::Getsx()
+{
+    return sx;
+}
+
+int CCarre::Getsy()
+{
+    return sy;
+}
+
+int CCarre::GetCote()
+{
+    return cote;
+}

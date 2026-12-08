@@ -1,0 +1,26 @@
+#include <iostream>
+#include "carre.h"
+
+using namespace std;
+
+void CCarre::Setsx(int sx1)
+{
+    sx = sx1;
+}
+
+void CCarre::Setsy(int sy1)
+{
+    sy = sy1;
+}
+
+void CCarre::Setcote(int cote1)
+{
+    cote = cote1;
+}
+
+void CCarre::Afficher()
+{
+    cout << "Caracteristiques du carre :" << endl;
+    cout << "  Sommet superieur gauche : (" << sx << ", " << sy << ")" << endl;
+    cout << "  Cote : " << cote << " pixels" << endl;
+}

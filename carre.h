@@ -1,11 +1,22 @@
 #pragma once
+
 class CCarre
 {
 private:
-	int sx;
-	int sy;
-	int cote;
+    int sx;
+    int sy;
+    int cote;
 
 public:
-	// Les méthodes seront ajoutées ici dans la suite du TP
+
+    void Setsx(int sx1);
+
+    
+    void Setsy(int sy1);
+
+   
+    void Setcote(int cote1);
+
+    
+    void Afficher();
 };
